@@ -28,4 +28,35 @@ if x > 0
   x + 1
 else
   x + 2
+
+if x > 0
+  x + 1
+else if x < 0
+  x + 2
+
+unless x > 0
+  x + 1
+else unless x < 0
+  x + 2
+
+if x > 0 then x + 1
+if x > 0 then x + 1 else x + 2
+
+# while
+while x < 5
+  x += 1
+until x < 5
+  x += 1
+
+while x < 5 do x += 1
+
+# do-while
+do
+  x += 1
+while x < 5
+do
+  x += 1
+until x < 5
+
+do x += 1 while x < 5
 ```
