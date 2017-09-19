@@ -60,6 +60,12 @@ until x < 5
 
 do x += 1 while x < 5
 
+for e of [ 1 2 3 4 5 ]
+  stdout puts e
+
+for (k, v) of { a: 1, b: 2, c: 3 }
+  stdout puts e
+
 # Arrays
 Array 1, 2, 3
 1, 2, 3 Array
@@ -87,12 +93,21 @@ a: 1, b: 2, c: 3 Map
 # Tuple
 Tuple 1, 2, 3
 1, 2, 3 Tuple
-<1 (2 + 2) 3>
-<
+<[ 1 (2 + 2) 3 ]>
+<[
   1
   2 + 2
   3
->
+]>
 
 1 . 2   # 2-Tuple short hand, cons-syntax
+
+# Record
+
+<{ a: 1 b: (2 + 2) c: 3 }>
+<{
+  a: 1
+  b: 2 + 2
+  c: 3
+}>
 ```
