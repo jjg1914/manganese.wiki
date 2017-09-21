@@ -18,12 +18,18 @@
 
 # supported operators: + - * / % ** & | ^ ! && ||
 
-# Floats
+# Float
 
 .345
 0.345
+123.
+1.2E234
 
 # Complex, Quarternion
+
+1.2i
+2+3i
+1+2i+3j+4k
 
 # Strings
 
